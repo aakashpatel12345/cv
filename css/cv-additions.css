@@ -1,0 +1,43 @@
+.experience,
+.education,
+.certifications {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: left;
+}
+
+.experience h2,
+.education h2,
+.certifications h2 {
+  text-align: center;
+}
+
+.job {
+  margin-bottom: 2rem;
+}
+
+.job h3 {
+  margin-bottom: 0.25rem;
+}
+
+.job-meta {
+  margin-top: 0;
+  font-style: italic;
+}
+
+.job ul,
+.certifications ul {
+  padding-left: 1.25rem;
+  line-height: 1.6;
+}
+
+.job li,
+.certifications li {
+  margin-bottom: 0.5rem;
+}
+
+.education p,
+.certifications p {
+  line-height: 1.6;
+}
